@@ -2,6 +2,7 @@
 
 echo "Criando diretórios..."
 
+#Diretórios do projeto
 mkdir /publico
 mkdir /adm
 mkdir /ven
