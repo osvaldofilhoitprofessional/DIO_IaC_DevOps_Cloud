@@ -14,6 +14,7 @@ echo "Executando como root..."
 
 echo "Atualizando repositórios e instalando dependências..."
 
+#Atualização dos repositórios e instalação do Apache2, unzip e wget
 apt update
 apt install apache2 unzip wget -y
 
